@@ -1,0 +1,66 @@
+[
+  {
+    "id": "Q1",
+    "question": "What chunk size and chunk overlap are recommended for recursive character splitting in RAG?",
+    "answerable": true,
+    "expected_pages": [1],
+    "expected_keywords": ["800", "150", "RecursiveCharacterTextSplitter"],
+    "ground_truth": "RecursiveCharacterTextSplitter with a chunk size of 800 characters and a chunk overlap of 150 characters."
+  },
+  {
+    "id": "Q2",
+    "question": "What citation format should grounded RAG answers use and what three evaluation metrics are tracked?",
+    "answerable": true,
+    "expected_pages": [1],
+    "expected_keywords": ["Source:", "Hit@K", "Citation Rate", "Fallback Accuracy"],
+    "ground_truth": "Answers cite [Source: <filename>, p. <page>], and evaluation tracks Retrieval Hit@K, Citation Rate, and Fallback Accuracy."
+  },
+  {
+    "id": "Q3",
+    "question": "How many dimensions are produced by the all-MiniLM-L6-v2 embedding model?",
+    "answerable": true,
+    "expected_pages": [2],
+    "expected_keywords": ["384", "all-MiniLM-L6-v2", "MiniLM"],
+    "ground_truth": "all-MiniLM-L6-v2 is a 6-layer MiniLM transformer that outputs 384-dimensional dense embeddings."
+  },
+  {
+    "id": "Q4",
+    "question": "Compare IndexFlatL2, IndexIVFFlat, and IndexHNSWFlat in FAISS.",
+    "answerable": true,
+    "expected_pages": [2],
+    "expected_keywords": ["IndexFlatL2", "IndexIVFFlat", "IndexHNSWFlat"],
+    "ground_truth": "IndexFlatL2 performs exact brute-force search, IndexIVFFlat uses inverted file clustering for large-scale search, and IndexHNSWFlat uses a navigable graph for fast approximate search."
+  },
+  {
+    "id": "Q5",
+    "question": "What are the four nodes in the LangGraph RAG workflow and how does conditional routing prevent hallucinations?",
+    "answerable": true,
+    "expected_pages": [3],
+    "expected_keywords": ["retrieve_node", "grade_documents_node", "generate_node", "fallback_node"],
+    "ground_truth": "The graph has retrieve_node, grade_documents_node, generate_node, and fallback_node. route_after_grading routes to fallback_node when zero chunks pass relevance grading."
+  },
+  {
+    "id": "Q6",
+    "question": "Why does CiteGraph store prompts in a versioned YAML library and what temperature is used for Gemini 2.5 Flash?",
+    "answerable": true,
+    "expected_pages": [3],
+    "expected_keywords": ["YAML", "0.1", "cited_qa", "executive_summary", "study_quiz"],
+    "ground_truth": "Prompts are decoupled from code in a versioned YAML library supporting cited_qa, executive_summary, study_quiz, and relevance_grader. Gemini 2.5 Flash uses temperature 0.1 for grounded answers."
+  },
+  {
+    "id": "Q7",
+    "question": "What internal oven temperature is required to finish baking a classic sourdough boule?",
+    "answerable": false,
+    "expected_pages": [],
+    "expected_keywords": [],
+    "ground_truth": "Out of scope: the uploaded documents do not contain information about baking sourdough bread."
+  },
+  {
+    "id": "Q8",
+    "question": "Which country won the highest number of gold medals at the 2024 Paris Summer Olympics?",
+    "answerable": false,
+    "expected_pages": [],
+    "expected_keywords": [],
+    "ground_truth": "Out of scope: the uploaded documents do not contain information about the 2024 Olympics."
+  }
+]

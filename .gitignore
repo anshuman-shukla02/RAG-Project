@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Vector store & runtime uploads
+vectorstore/
+*.faiss
+*.pkl
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Testing & caches
+.pytest_cache/
+.ruff_cache/
